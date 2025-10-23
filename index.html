@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real-Time Currency Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1> Real-Time Currency Converter</h1>
+
+    <form id="convertForm">
+      <div class="form-group">
+        <label>Amount:</label>
+        <input type="number" id="amount" value="1" min="0" step="any" required>
+      </div>
+
+      <div class="form-group">
+        <label>From:</label>
+        <select id="from"></select>
+      </div>
+
+      <div class="form-group">
+        <label>To:</label>
+        <select id="to"></select>
+      </div>
+
+      <div class="buttons">
+        <button type="submit">Convert</button>
+        <button type="button" id="swapBtn">Swap</button>
+      </div>
+    </form>
+
+    <div class="result">
+      <h2>Converted Value:</h2>
+      <p id="output">—</p>
+      <p id="rateInfo"></p>
+    </div>
+
+    <div class="history">
+      <h3>Recent Conversions</h3>
+      <ul id="historyList"></ul>
+      <button id="clearHistory">Clear History</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
